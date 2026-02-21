@@ -1,1 +1,25 @@
 this is frist file
+if ((_user?.isFinancialAnalyst ?? false))
+ try {
+        _user = await ApiService.getCurrentUser();
+      } catch (e) {
+        debugPrint(e.toString());
+      }
+  UserModel? _user;
+import '../models/user_model.dart';
+if (_user?.role == 'manager')
+if (_user?.role == 'manager' ||
+                                  _user?.role == 'safety_officer')
+
+ if (_user?.role != 'financial_analyst' ||_user?.role != 'dispatcher' )
+
+sahil@gmail.com 1234567
+
+final auth = context.watch<AuthProvider>();
+    dynamic user = auth.user;
+    String role = user.role;
+
+if (role == 'manager')
+import 'package:fleetflow/providers/auth_provider.dart';
+
+import 'package:provider/provider.dart';
